@@ -1,0 +1,26 @@
+<books>
+    <book>
+        <bookTitle>Little Women</bookTitle>
+        <bookAuthor>Louisa May Alcott</bookAuthor>
+        <bookPrice>150</bookPrice>
+        <bookReleaseDate>1850-07-10</bookReleaseDate>
+    </book>
+    <book>
+        <bookTitle>Secretul Secretelor</bookTitle>
+        <bookAuthor>Dan Brown</bookAuthor>
+        <bookPrice>200</bookPrice>
+        <bookReleaseDate>2025-10-10</bookReleaseDate>
+    </book>
+    <book>
+        <bookTitle>The Inheritance Games</bookTitle>
+        <bookAuthor>Sherley Johnson</bookAuthor>
+        <bookPrice>125</bookPrice>
+        <bookReleaseDate>2023-12-12</bookReleaseDate>
+    </book>
+    <book>
+        <bookTitle>Padurea norvegiana</bookTitle>
+        <bookAuthor>Murakami</bookAuthor>
+        <bookPrice>95</bookPrice>
+        <bookReleaseDate>2010-08-23</bookReleaseDate>
+    </book>
+</books>
